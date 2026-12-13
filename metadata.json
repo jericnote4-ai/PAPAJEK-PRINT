@@ -1,0 +1,6 @@
+{
+  "name": "Simple Rush ID Print",
+  "description": "Fast ID photo cropping, studio background replacement, rush ID print sheet layouts, and a standalone Windows desktop installer.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

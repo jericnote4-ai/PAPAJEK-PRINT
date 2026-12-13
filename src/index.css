@@ -1,0 +1,315 @@
+@import "tailwindcss";
+
+@layer base {
+  :root,
+  [data-theme="cyber-cyan"] {
+    --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+    --font-sans: "Public Sans", system-ui, -apple-system, sans-serif;
+    --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+    --studio-bg: #020917;
+    --studio-surface: #04132b;
+    --studio-surface-2: #061c3d;
+    --studio-input-bg: #031024;
+    --studio-stage-bg: #010612;
+    --studio-card-top: rgba(6, 34, 75, 0.96);
+    --studio-card-mid: rgba(4, 20, 44, 0.96);
+    --studio-card-bot: #020a18;
+    --studio-radial: rgba(14, 76, 163, 0.45);
+    --studio-radial-mid: rgba(4, 21, 51, 0.85);
+    --studio-border: rgba(34, 211, 238, 0.36);
+    --studio-border-strong: rgba(34, 211, 238, 0.78);
+    --studio-glow: rgba(34, 211, 238, 0.42);
+    --studio-accent: #0284c7;
+    --studio-accent-bright: #22d3ee;
+    --studio-accent-soft: rgba(34, 211, 238, 0.14);
+    --studio-text: #f8fafc;
+    --studio-muted: #94a3b8;
+    --studio-stripe-1: #22d3ee;
+    --studio-stripe-2: #38bdf8;
+    --studio-stripe-3: #3b82f6;
+  }
+
+  [data-theme="royal-cobalt"] {
+    --studio-bg: #03081c;
+    --studio-surface: #071230;
+    --studio-surface-2: #0b1c47;
+    --studio-input-bg: #040d24;
+    --studio-stage-bg: #020510;
+    --studio-card-top: rgba(17, 36, 92, 0.96);
+    --studio-card-mid: rgba(9, 22, 60, 0.96);
+    --studio-card-bot: #03091f;
+    --studio-radial: rgba(37, 99, 235, 0.45);
+    --studio-radial-mid: rgba(8, 20, 58, 0.88);
+    --studio-border: rgba(96, 165, 250, 0.38);
+    --studio-border-strong: rgba(96, 165, 250, 0.8);
+    --studio-glow: rgba(59, 130, 246, 0.45);
+    --studio-accent: #2563eb;
+    --studio-accent-bright: #60a5fa;
+    --studio-accent-soft: rgba(59, 130, 246, 0.16);
+    --studio-text: #f8fafc;
+    --studio-muted: #94a3b8;
+    --studio-stripe-1: #60a5fa;
+    --studio-stripe-2: #3b82f6;
+    --studio-stripe-3: #6366f1;
+  }
+
+  [data-theme="emerald-neon"] {
+    --studio-bg: #02120f;
+    --studio-surface: #041e19;
+    --studio-surface-2: #072b24;
+    --studio-input-bg: #031713;
+    --studio-stage-bg: #010b09;
+    --studio-card-top: rgba(6, 56, 46, 0.96);
+    --studio-card-mid: rgba(4, 34, 28, 0.96);
+    --studio-card-bot: #021410;
+    --studio-radial: rgba(16, 185, 129, 0.36);
+    --studio-radial-mid: rgba(4, 36, 30, 0.88);
+    --studio-border: rgba(52, 211, 153, 0.36);
+    --studio-border-strong: rgba(52, 211, 153, 0.78);
+    --studio-glow: rgba(16, 185, 129, 0.42);
+    --studio-accent: #059669;
+    --studio-accent-bright: #34d399;
+    --studio-accent-soft: rgba(16, 185, 129, 0.15);
+    --studio-text: #f0fdf4;
+    --studio-muted: #94a3b8;
+    --studio-stripe-1: #34d399;
+    --studio-stripe-2: #10b981;
+    --studio-stripe-3: #14b8a6;
+  }
+
+  [data-theme="crimson-pro"] {
+    --studio-bg: #12040a;
+    --studio-surface: #1b0710;
+    --studio-surface-2: #260b17;
+    --studio-input-bg: #14050c;
+    --studio-stage-bg: #0b0206;
+    --studio-card-top: rgba(64, 15, 34, 0.96);
+    --studio-card-mid: rgba(38, 9, 21, 0.96);
+    --studio-card-bot: #16040b;
+    --studio-radial: rgba(225, 29, 72, 0.38);
+    --studio-radial-mid: rgba(34, 7, 18, 0.88);
+    --studio-border: rgba(251, 113, 133, 0.38);
+    --studio-border-strong: rgba(251, 113, 133, 0.78);
+    --studio-glow: rgba(244, 63, 94, 0.42);
+    --studio-accent: #e11d48;
+    --studio-accent-bright: #fb7185;
+    --studio-accent-soft: rgba(244, 63, 94, 0.16);
+    --studio-text: #fff1f2;
+    --studio-muted: #cbd5e1;
+    --studio-stripe-1: #fb7185;
+    --studio-stripe-2: #f43f5e;
+    --studio-stripe-3: #e11d48;
+  }
+
+  [data-theme="clean-light"] {
+    --studio-bg: #f1f5f9;
+    --studio-surface: #ffffff;
+    --studio-surface-2: #f8fafc;
+    --studio-input-bg: #ffffff;
+    --studio-stage-bg: #e2e8f0;
+    --studio-card-top: #ffffff;
+    --studio-card-mid: #f8fafc;
+    --studio-card-bot: #f1f5f9;
+    --studio-radial: rgba(59, 130, 246, 0.12);
+    --studio-radial-mid: rgba(241, 245, 249, 0.95);
+    --studio-border: #cbd5e1;
+    --studio-border-strong: #2563eb;
+    --studio-glow: rgba(37, 99, 235, 0.18);
+    --studio-accent: #2563eb;
+    --studio-accent-bright: #1d4ed8;
+    --studio-accent-soft: rgba(37, 99, 235, 0.09);
+    --studio-text: #0f172a;
+    --studio-muted: #64748b;
+    --studio-stripe-1: #2563eb;
+    --studio-stripe-2: #0284c7;
+    --studio-stripe-3: #38bdf8;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--studio-bg);
+    color: var(--studio-text);
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-mono {
+    font-family: var(--font-mono);
+  }
+}
+
+.app-drag {
+  -webkit-app-region: drag;
+}
+
+.app-no-drag {
+  -webkit-app-region: no-drag;
+}
+
+/* Dashboard-matched Studio Modal Theme System across all dark studio themes */
+html:not([data-theme="clean-light"]) .studio-modal-shell {
+  background-color: rgba(1, 6, 18, 0.78);
+}
+
+html:not([data-theme="clean-light"]) .studio-modal-shell > div {
+  background: linear-gradient(180deg, var(--studio-surface) 0%, var(--studio-bg) 100%) !important;
+  border-color: var(--studio-border-strong) !important;
+  color: var(--studio-text) !important;
+  box-shadow:
+    0 0 42px -10px var(--studio-glow),
+    0 24px 54px rgba(0, 0, 0, 0.78),
+    inset 0 1px 0 rgba(255, 255, 255, 0.12) !important;
+}
+
+html:not([data-theme="clean-light"]) .studio-modal-shell :is(.bg-white):not(.paper-sheet):not(.paper-sheet *) {
+  background-color: var(--studio-surface) !important;
+}
+
+html:not([data-theme="clean-light"]) .studio-modal-shell :is(.bg-slate-50, .bg-slate-50\/70, .bg-slate-50\/60, .bg-slate-50\/80):not(.paper-sheet):not(.paper-sheet *) {
+  background-color: var(--studio-surface-2) !important;
+}
+
+html:not([data-theme="clean-light"]) .studio-modal-shell :is(.bg-slate-100, .bg-slate-200, .bg-slate-200\/75):not(.paper-sheet):not(.paper-sheet *) {
+  background-color: var(--studio-stage-bg) !important;
+}
+
+html:not([data-theme="clean-light"]) .studio-modal-shell :is(.border-slate-100, .border-slate-200, .border-slate-300, .border-slate-200\/80, .divide-slate-200):not(.paper-sheet):not(.paper-sheet *) {
+  border-color: var(--studio-border) !important;
+}
+
+html:not([data-theme="clean-light"]) .studio-modal-shell :is(.text-slate-900, .text-slate-800):not(.paper-sheet):not(.paper-sheet *) {
+  color: var(--studio-text) !important;
+}
+
+html:not([data-theme="clean-light"]) .studio-modal-shell :is(.text-slate-700, .text-slate-600):not(.paper-sheet):not(.paper-sheet *) {
+  color: #cbd5e1 !important;
+}
+
+html:not([data-theme="clean-light"]) .studio-modal-shell :is(.text-slate-500, .text-slate-400):not(.paper-sheet):not(.paper-sheet *) {
+  color: var(--studio-muted) !important;
+}
+
+html:not([data-theme="clean-light"]) .studio-modal-shell :is(.text-blue-600, .text-blue-700):not(.paper-sheet):not(.paper-sheet *) {
+  color: var(--studio-accent-bright) !important;
+}
+
+html:not([data-theme="clean-light"]) .studio-modal-shell :is(.bg-blue-50, .bg-blue-50\/70, .bg-blue-50\/60, .bg-blue-50\/40):not(.paper-sheet):not(.paper-sheet *) {
+  background-color: var(--studio-accent-soft) !important;
+}
+
+html:not([data-theme="clean-light"]) .studio-modal-shell :is(.border-blue-600, .border-blue-500, .border-blue-200):not(.paper-sheet):not(.paper-sheet *) {
+  border-color: var(--studio-border-strong) !important;
+}
+
+html:not([data-theme="clean-light"]) .studio-modal-shell :is(.bg-blue-600):not(.paper-sheet):not(.paper-sheet *) {
+  background: linear-gradient(135deg, var(--studio-accent) 0%, var(--studio-accent-bright) 100%) !important;
+  color: #ffffff !important;
+  box-shadow: 0 0 18px -4px var(--studio-glow);
+}
+
+html:not([data-theme="clean-light"]) .studio-modal-shell :is(.bg-slate-900):not(.paper-sheet):not(.paper-sheet *) {
+  background-color: var(--studio-accent-soft) !important;
+  border: 1px solid var(--studio-border-strong) !important;
+  color: var(--studio-text) !important;
+}
+
+html:not([data-theme="clean-light"]) .studio-modal-shell :is(.bg-amber-50):not(.paper-sheet):not(.paper-sheet *) {
+  background-color: rgba(245, 158, 11, 0.12) !important;
+}
+
+html:not([data-theme="clean-light"]) .studio-modal-shell :is(.border-amber-200, .border-amber-300):not(.paper-sheet):not(.paper-sheet *) {
+  border-color: rgba(251, 191, 36, 0.45) !important;
+}
+
+html:not([data-theme="clean-light"]) .studio-modal-shell :is(.text-amber-950, .text-amber-900, .text-amber-800, .text-amber-700):not(.paper-sheet):not(.paper-sheet *) {
+  color: #fde68a !important;
+}
+
+html:not([data-theme="clean-light"]) .studio-modal-shell :is(.bg-emerald-50):not(.paper-sheet):not(.paper-sheet *) {
+  background-color: rgba(16, 185, 129, 0.14) !important;
+}
+
+html:not([data-theme="clean-light"]) .studio-modal-shell :is(.border-emerald-200):not(.paper-sheet):not(.paper-sheet *) {
+  border-color: rgba(52, 211, 153, 0.45) !important;
+}
+
+html:not([data-theme="clean-light"]) .studio-modal-shell :is(.text-emerald-900, .text-emerald-700):not(.paper-sheet):not(.paper-sheet *) {
+  color: #a7f3d0 !important;
+}
+
+html:not([data-theme="clean-light"]) .studio-modal-shell :is(.bg-red-50):not(.paper-sheet):not(.paper-sheet *) {
+  background-color: rgba(244, 63, 94, 0.14) !important;
+}
+
+html:not([data-theme="clean-light"]) .studio-modal-shell :is(.border-red-200):not(.paper-sheet):not(.paper-sheet *) {
+  border-color: rgba(251, 113, 133, 0.45) !important;
+}
+
+html:not([data-theme="clean-light"]) .studio-modal-shell :is(input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="color"]), select, textarea):not(.paper-sheet):not(.paper-sheet *) {
+  background-color: var(--studio-input-bg) !important;
+  color: var(--studio-text) !important;
+  border-color: var(--studio-border) !important;
+}
+
+html:not([data-theme="clean-light"]) .studio-modal-shell button:is(.hover\:bg-slate-100, .hover\:bg-slate-50):hover:not(.paper-sheet):not(.paper-sheet *) {
+  background-color: var(--studio-accent-soft) !important;
+}
+
+/* Keep physical print preview sheets and QR frames crisp pure white paper in all themes */
+.paper-sheet {
+  background-color: #ffffff !important;
+  color: #0f172a !important;
+}
+
+/* Precision print styling for direct 1:1 physical printouts */
+@media print {
+  @page {
+    margin: 0;
+  }
+
+  html,
+  body,
+  #root {
+    margin: 0 !important;
+    padding: 0 !important;
+    width: auto !important;
+    height: auto !important;
+    min-height: 0 !important;
+    overflow: visible !important;
+    background: #ffffff !important;
+    background-image: none !important;
+    color: #0f172a !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .no-print,
+  #root > :not(.print-only-sheet) {
+    display: none !important;
+  }
+
+  .print-only-sheet {
+    display: block !important;
+    position: static !important;
+    inset: auto !important;
+    width: auto !important;
+    height: auto !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    box-shadow: none !important;
+    border: none !important;
+    outline: none !important;
+    background: #ffffff !important;
+    overflow: visible !important;
+  }
+
+  .print-only-sheet img {
+    display: block;
+    border: none !important;
+    outline: none !important;
+    box-shadow: none !important;
+  }
+}
